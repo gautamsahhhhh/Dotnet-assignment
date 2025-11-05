@@ -1,0 +1,14 @@
+C:\Users\Acer\NewApp\bin\Debug\net9.0\NewApp.exe
+C:\Users\Acer\NewApp\bin\Debug\net9.0\NewApp.deps.json
+C:\Users\Acer\NewApp\bin\Debug\net9.0\NewApp.runtimeconfig.json
+C:\Users\Acer\NewApp\bin\Debug\net9.0\NewApp.dll
+C:\Users\Acer\NewApp\bin\Debug\net9.0\NewApp.pdb
+C:\Users\Acer\NewApp\obj\Debug\net9.0\NewApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Acer\NewApp\obj\Debug\net9.0\NewApp.AssemblyInfoInputs.cache
+C:\Users\Acer\NewApp\obj\Debug\net9.0\NewApp.AssemblyInfo.cs
+C:\Users\Acer\NewApp\obj\Debug\net9.0\NewApp.csproj.CoreCompileInputs.cache
+C:\Users\Acer\NewApp\obj\Debug\net9.0\NewApp.dll
+C:\Users\Acer\NewApp\obj\Debug\net9.0\refint\NewApp.dll
+C:\Users\Acer\NewApp\obj\Debug\net9.0\NewApp.pdb
+C:\Users\Acer\NewApp\obj\Debug\net9.0\NewApp.genruntimeconfig.cache
+C:\Users\Acer\NewApp\obj\Debug\net9.0\ref\NewApp.dll
